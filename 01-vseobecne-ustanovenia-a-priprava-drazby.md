@@ -62,6 +62,13 @@ Písmená h) a i) rozlišujú výťažok dražby (suma dosiahnutá vydražením 
 
 Zmarenie dražby (písm. j) je viazané výlučne na neuhradenie ceny vydražiteľom v lehote; jeho následky upravuje § 21. Písmená k) a l) zavádzajú Notársky centrálny register dražieb ako verejne prístupný informačný systém spravovaný Notárskou komorou Slovenskej republiky za poplatok; na jeho existenciu nadväzuje doplnenie Notárskeho poriadku v Čl. II zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/118/2017](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf) — 28. 1. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-118-2017.md)
+  > „V tejto súvislosti dovolací súd zdôrazňuje, že úspešnosť dobrovoľnej dražby vzhľadom na cieľ, ktorý sa ňou sleduje … je závislá od podmienok, za akých je vykonávaná. Jednou z týchto podmienok je aj dostatočná informovanosť čo najširšieho okruhu osôb o jej konaní, a tiež vhodne stanovené miesto, dátum a čas tak, aby sa dražby mohli zúčastniť všetci potencionálni záujemcovia o draženie, rovnako ako verejnosť; samotná vzdialenosť miesta konania dražby od miesta draženej nehnuteľnosti nemusí byť vždy dôvodom vyslovenia neplatnosti dražby, ale dôvodom jej neplatnosti bude vždy vtedy, ak takáto vzdialenosť viedla, prípadne spôsobila ohrozenie alebo porušenie práv dražbou dotknutých osôb, a to napríklad tak, že im hoci len nepriamo znemožnila účasť na dobrovoľnej dražbe, t. j. ak táto vzdialenosť bola neprimeraná od draženej nehnuteľnosti (porovnaj 8 Cdo 58/2018).“
+- *NS SR* [2Cdo/60/2023](https://obcan.justice.sk/content/public/item/d9569bf4-1085-4a95-9e32-5ec594534420) — 30. 7. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-60-2023.md)
+  > „Dobrovoľná dražba … má byť verejná tak z hľadiska možnosti účasti všetkých potenciálnych záujemcov o draženie, ako aj z hľadiska účasti verejnosti. Prístup verejnosti do dražobnej miestnosti nesmie byť obmedzený tak, aby musela prekonať prekážku spôsobilú odradiť ju od vstupu do tejto miestnosti. Ak ide o dobrovoľnú dražbu nehnuteľnosti určenej na bývanie, je spravidla v rozpore s požiadavkou primeranosti a vhodnosti stanovenia podmienok dražby také určenie miesta konania dražby, ktoré v dôsledku jeho neprimerane veľkej vzdialenosti od draženej nehnuteľnosti obmedzí možnosť účasti na dražbe tých záujemcov, pre ktorých môže byť geografická poloha nehnuteľnosti rozhodujúca.“
+
 ### § 3 — Predmet dražby
 
 **Znenie predpisu:**
@@ -230,6 +237,13 @@ Pri nehnuteľnosti musí navrhovateľ predložiť dražobníkovi list vlastníct
 
 Príklad: Spoločenstvo vlastníkov bytov navrhuje dražbu bytu pre nedoplatky; jeho oprávnenie navrhnúť dražbu vyplýva z osobitného zákona a musí vyhlásiť, že byt je možné dražiť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/115/2023](https://obcan.justice.sk/content/public/item/d7434a9e-96aa-49da-aa5b-a9b89dc5db30) — 13. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-115-2023.md)
+  > „Dovolací súd k tomu zdôrazňuje, že ak žalovaná 1/ v rámci dobrovoľnej dražby uplatnila plnenia majúce svoj základ v neprijateľných zmluvných podmienkach spotrebiteľskej úverovej zmluvy, prieskumu ich oprávnenosti sa žalobcovia žalobou na určenie neplatnosti dražby (§ 21 ods. 2 zákona č. 527/2002 Z. z.) môžu domáhať, ak záložný veriteľ (žalovaná 1/) vo vyhlásení podľa … uplatní pohľadávku, ktorej základ bude spočívať v neprijateľnej zmluvnej podmienke, pretože tým dochádza k porušeniu tohto ustanovenia tým, že záložný veriteľ uplatní pohľadávku, ktorá neexistuje.“
+- *NS SR* [2Cdo/210/2021](https://obcan.justice.sk/content/public/item/2fd0b6cf-9032-4d46-9e95-397c67b3d8c3) — 30. 1. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-210-2021.md)
+  > „Ak záložný veriteľ vo vyhlásení podľa … o dobrovoľných dražbách uplatní pohľadávku, ktorej pravosť je spochybňovaná existenciou neprijateľných zmluvných podmienok s ňou súvisiacich, súd je povinný tieto v konaní o určenie neplatnosti dražby skúmať.“
+
 ### § 8 — Archivačná povinnosť
 
 **Znenie predpisu:**
@@ -266,6 +280,11 @@ Odsek 3 demonštratívne vymenúva úkony licitátora: otvorenie dražby (§ 2 p
 
 Úkony licitátora sa pripočítavajú dražobníkovi. Pochybenie licitátora pri udeľovaní príklepu alebo pri žrebovaní tak môže založiť neplatnosť dražby (§ 21) a zodpovednosť dražobníka (§ 33).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2MCdo/20/2011](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) — 18. 12. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2MCdo-20-2011.md)
+  > „Príklep v dobrovoľnej dražbe udeľuje licitátor, ktorým je podľa … zamestnanec dražobníka, ktorý je oprávnený robiť na dražbe úkony v mene a na účet dražobníka. Dražobník je podľa § 6 ods. 1 až 3 tohto zákona podnikateľom, ktorý organizovanie dobrovoľných dražieb vykonáva ako svoje podnikanie na základe živnostenského oprávnenia. Z uvedených dvoch ustanovení je zrejmé, že činnosť licitátora a dražobníka pri dražbe je činnosťou súkromnoprávneho charakteru (obaja nevykonávajú verejnú moc).“
+
 #### DRUHÁ ČASŤ — DRAŽBA
 
 ### § 10 — Zasielanie a doručovanie písomností a zasielanie peňažných čiastok
@@ -287,6 +306,14 @@ Ustanovenie upravuje spôsob doručovania písomností a nakladania s peňažný
 Odsek 1 ďalej obmedzuje hotovostné skladanie peňažných čiastok na výšku podľa osobitného predpisu o obmedzení platieb v hotovosti (poznámka [11aa]). Odsek 2 pripúšťa hotovosť, poštovú peňažnú zásielku do vlastných rúk, bankový prevod či iný bezhotovostný spôsob; dražobník môže pripustiť aj šek alebo platobnú kartu.
 
 Významné je pravidlo o okamihu odoslania pri bezhotovostnom prevode: čiastka je odoslaná odpísaním z účtu odosielateľa pod podmienkou, že bude pripísaná na účet príjemcu. Pre dodržanie lehôt (napr. pri úhrade ceny podľa § 26 alebo zložení zábezpeky podľa § 14) teda rozhoduje odpísanie z účtu, ak k pripísaniu skutočne dôjde.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/178/2018](https://obcan.justice.sk/content/public/item/00bb6619-28fe-4504-81ec-16ec496dd143) — 27. 3. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-178-2018.md)
+  > „V otázke splnenia predpokladov pre účinné uplatnenie tzv. fikcie doručenia písomností (na ktoré odkazuje … v znení účinnom v čase konania dražby) je rozhodovacia prax dovolacieho súdu ustálená, pričom podľa nej súdy v danej veci i postupovali.“
+  >
+  > „Dovolací súd v tomto smere okrajovo dodáva, že okolnosť, že žalovaný 1/ nemal pri doručovaní písomností o skutočnom bydlisku žalobcov vedomosť alebo okolnosť, že zásielky, ktoré boli zasielané na známu adresu žalobcom sa vracali len ako nevyzdvihnuté v odbernej lehote, bez toho, aby boli známe okolnosti, že v skutočnosti sa adresáti na tejto adrese nezdržiavajú, nemajú v tomto kontexte právny význam.“
+  *Poznámka:* Rozhodnutie vychádza z primeraného použitia § 47 ods. 2 Občianskeho súdneho poriadku, ktorý bol od 1. 7. 2016 nahradený Civilným sporovým poriadkom.
 
 ### § 11 — Ďalšie podmienky postupu pri dražbách
 
@@ -320,6 +347,13 @@ Odsek 6 ukladá prítomným povinnosť nerušiť priebeh dražby správaním odp
 
 Príklad: Dražobník dražiaci rodinný dom v obci zverejní 15 dní vopred oznámenie na úradnej tabuli obce a v regionálnej tlači a zároveň na plot domu pripevní pásku s označením podľa prílohy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/118/2017](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf) — 28. 1. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-118-2017.md)
+  > „Najvyšší súd už judikoval vo svojich rozhodnutiach sp. zn. 4 Cdo 100/2012 a sp. zn. 3 Cdo 401/2014, že ak je miesto dobrovoľnej dražby príliš vzdialené od draženej nehnuteľnosti, je to dôvod neplatnosti takejto dražby, pretože tým dochádza k zásadnému obmedzeniu účasti na dražbe.“
+- *NS SR* [2Cdo/200/2022](https://obcan.justice.sk/content/public/item/84c00810-8abc-464d-ba29-600847ef24db) — 29. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-200-2022.md)
+  > „Prenos dôkaznej povinnosti zo žalobcu na žalovaného v prípade splnenia povinnosti dražobníka podľa … nebol namieste; z tvrdení žalovaného 2/ vyplýva, že svoju povinnosť splnil, oznámenie o dražbe zaslal obecnému úradu, svoje tvrdenie preukázal listinným dôkazom. Dovolací súd len dodáva, že podľa § 11 ods. 4 posledná veta zákona č. 527/2002 Z. z. obec je povinná bezodplatne a bezodkladne takéto oznámenie zverejniť.“
+
 ### § 12 — Ohodnotenie predmetu dražby
 
 **Znenie predpisu:**
@@ -349,6 +383,14 @@ Odseky 2 a 3 upravujú súčinnosť vlastníka, držiteľa a nájomcu. Na predch
 Odseky 4 až 6 obsahujú procesnú ochranu vlastníka pri výkone záložného práva. Dražobník mu musí najneskôr 30 dní pred dražbou zaslať znalecký posudok. Vlastník môže do desiatich pracovných dní od doručenia vzniesť námietky a žiadať nový posudok iným znalcom. Dražobník sa musí s námietkami písomne vysporiadať a odpoveď zaslať najneskôr päť pracovných dní pred dražbou; nový posudok zabezpečí do 30 dní od doručenia žiadosti. Rozhodujúci je posudok, ktorý určil vyššiu všeobecnú hodnotu (ods. 6). Toto pravidlo má priamy dopad na minimálnu výšku najnižšieho podania, ktorá sa pri výkone záložného práva odvíja od hodnoty určenej znaleckým posudkom (§ 16 ods. 6).
 
 Príklad: Prvý posudok ohodnotí byt na 120 000 eur, revízny posudok vyžiadaný vlastníkom na 135 000 eur. Pre dražbu sa použije hodnota 135 000 eur.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/15/2021](https://obcan.justice.sk/content/public/item/55e841f4-9c5c-4b59-8d4f-b812055ba423) — 21. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-15-2021.md)
+  > „Ohodnotenie nehnuteľnosti by mohlo mať právny význam pre neplatnosť dražby (iba) v prípade, ak sa neuskutočnilo formou znaleckého posudku (4Cdo/12/2013), či v prípade, ak by dražobník zostal pasívny k námietkam vlastníka predmetu dražby podľa § 12 ods. 5 citovaného zákona, o ktoré prípady v danej veci nešlo. Vyslovené právne závery odvolacieho súdu, podľa ktorých sa žalobkyňa nemôže úspešne domáhať neplatnosti dražby pre vady znaleckého posudku, ktoré nenamietala zákonom predvídaným spôsobom … považuje dovolací súd za správne.“
+- *NS SR* [5Cdo/117/2018](https://www.nsud.sk/data/att/c00/503322.411b74.pdf) — 22. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-117-2018.md)
+  > „Dovolací súd zastáva názor, že žalovaný 2/ si splnil svoju zákonnú povinnosť zaslať dovolateľovi znalecký posudok najneskôr 30 dní pred dňom konania dražby. Je síce pravdou, že následná, zákonom stanovená lehota desiatich pracovných dní nestihla do dňa konania dražby uplynúť, avšak táto skutočnosť nie je tak závažná, aby zneplatnila celú dražbu. Dovolateľ nepreukázal, že bol na svojich právach v súvislosti s porušením citovaných ustanovení zákona č. 527/2002 Z. z. aj skutočne dotknutý, a to zásadným spôsobom.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 12 ods. 4 a 5 účinného od 1. 6. 2014 do 31. 10. 2015.
 
 ### § 13 — Obhliadka predmetu dražby
 
@@ -429,6 +471,11 @@ Odsek 3 stanovuje dvojitý strop: zábezpeka nesmie presiahnuť 30 % najnižšie
 Bez zloženia požadovanej zábezpeky nemožno byť účastníkom dražby (§ 5 ods. 6). Vydražiteľovi sa zábezpeka započítava do ceny (§ 26 ods. 3), ostatným sa vracia (§ 15). Pri zmarení dražby slúži na úhradu nákladov (§ 25 ods. 4).
 
 Príklad: Pri najnižšom podaní 100 000 eur môže zábezpeka dosiahnuť najviac 30 000 eur; pri najnižšom podaní 300 000 eur je limitom suma 49 790,88 eura, nie 90 000 eur.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/66/2019](https://obcan.justice.sk/content/public/item/85a081ce-7837-49cc-8ab5-473255f5fb8d) — 28. 8. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-66-2019.md)
+  > „Oznámenie o dražbe je totiž ten zdroj, z ktorého potencionálni záujemcovia o dražbu (ale aj širšia verejnosť), čerpajú informácie o predmete dražby a jej podmienkach. Ak sa dražobník rozhodne v rámci konkrétnej dražby požadovať zloženie dražobnej zábezpeky, musí preto v oznámení o dražbe uviesť obidva spôsoby zloženia dražobnej zábezpeky. Ak tak neurobí, treba to považovať za porušenie jeho povinnosti vyplývajúcej z ustanovenia … s následkom možnej neplatnosti takto uskutočnenej dražby.“
 
 ### § 15 — Vrátenie dražobnej zábezpeky a listín
 
@@ -572,6 +619,11 @@ Odsek 5 určuje okruh adresátov, ktorým sa oznámenie v týchto lehotách zasi
 
 Odsek 6 zjednodušuje doručovanie spoluvlastníkom v bytovom dome vyvesením v spoločných priestoroch. Odsek 7 ukladá vyvesiť oznámenie s dodatkami v mieste konania dražby. Rovnopis uložený u dražobníka musí byť podpísaný navrhovateľom s úradne osvedčeným podpisom (ods. 8). Odsek 9 dáva dlžníkovi a vlastníkovi právo zistiť výšku pohľadávky s príslušenstvom a nákladmi, čo im umožňuje dražbu odvrátiť plnením (§ 19 ods. 1 písm. k).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/66/2019](https://obcan.justice.sk/content/public/item/85a081ce-7837-49cc-8ab5-473255f5fb8d) — 28. 8. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-66-2019.md)
+  > „V preskúmavanej veci odvolací súd postupoval správne, keď na základe tvrdení žalobcu posudzoval, či boli porušené ním uvádzané ustanovenia … Dospel k správnemu záveru, podľa ktorého dražobník je povinný v oznámení o dražbe uviesť obidva spôsoby dražobnej zábezpeky … a keďže v oznámení chýbal údaj o možnosti zložiť dražobnú zábezpeku formou bankovej záruky, bolo porušené ustanovenie … Potiaľ možno s rozhodnutím odvolacieho súdu súhlasiť. Odvolací súd sa však opomenul zaoberať vecou aj z hľadiska (hoci to žalobcom v žalobe bolo tvrdené), či išlo v okolnostiach danej veci o také porušenie zákona, ktorým bol zároveň žalobca aj reálne dotknutý na svojich právach a teda, či je naplnený aj druhý predpoklad úspešnosti žaloby o určenie neplatnosti dražby.“
+
 ### § 18 — Zmeny v oznámení o dražbe
 
 **Znenie predpisu:**
@@ -637,3 +689,8 @@ Dôvody možno rozdeliť do skupín. Prvú tvoria dôvody na strane navrhovateľ
 Osobitný význam má písm. k): pri výkone záložného práva môže dlžník alebo vlastník dražbu odvrátiť tým, že pred dražbou zloží dražobníkovi sumu zodpovedajúcu pohľadávke s príslušenstvom a nákladom dražby v rozsahu svojej povinnosti; dražobník je oprávnený prijať plnenie popri veriteľovi. Výšku tejto sumy si môže zistiť podľa § 17 ods. 9; odmenu dražobníka v tomto prípade limituje § 25 ods. 2.
 
 Na orgán štátnej správy a územný samosprávny celok v postavení dražobníka sa dôvody podľa písm. a) až c) a h) až j) nevzťahujú (ods. 2). O upustení a jeho dôvodoch dražobník písomne vyrozumie osoby podľa § 17 ods. 5 (ods. 3), a ak bolo oznámenie zverejnené v Obchodnom vestníku, zverejní tam aj upustenie (ods. 4). Zložené zábezpeky vráti (§ 15 ods. 4). Po upustení nemožno vykonať opakovanú dražbu (§ 22 ods. 2).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/82/2023](https://obcan.justice.sk/content/public/item/73880326-5d5d-4fb5-a3a5-0c1e461c3125) — 11. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-82-2023.md)
+  > „Najvyšší súd uviedol, že záložný veriteľ výkon záložného práva uplatnil na dobrovoľnej dražbe u dražobníka. V dôsledku nariadeného neodkladného opatrenia súdom, ktorým zakázal záložnému veriteľovi - navrhovateľovi dražby zdržať sa výkonu záložného práva až do právoplatnosti skončenia konania vo veci samej (žaloba o určenie neplatnosti zmluvy o záložnom práve), dražobník upustil od vykonania dražby … K realizácii dražby teda nedošlo v dôsledku zásahu súdu autoritatívnym rozhodnutím, ktoré záložný veriteľ iba rešpektoval. Z uvedeného potom vyplýva, že zákaz výkonu záložného práva uložený neodkladným opatrením nemožno vykladať na ťarchu záložného veriteľa v tom zmysle, že tento „riadne nepokračoval“ (§ 112 Občianskeho zákonníka) v začatom dražobnom konaní.“

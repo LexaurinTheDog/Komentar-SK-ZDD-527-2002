@@ -46,6 +46,11 @@ Odsek 13 vyžaduje osvedčenie priebehu dražby notárskou zápisnicou pri byte,
 
 Príklad: Dvaja účastníci súčasne ponúknu 52 000 eur a nikto nepodá viac. Ak jeden z nich pred otvorením preukázal predkupné právo, príklep dostane on; inak rozhodne žreb.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/44/2022](https://obcan.justice.sk/content/public/item/9b512822-4e24-49e9-8e32-30c884631c10) — 30. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-44-2022.md)
+  > „Záznamovou listinou v takomto prípade je notárska zápisnica osvedčujúca priebeh dobrovoľnej dražby … ktorá formálne neosvedčujú právo ako také, ale osvedčujú právny úkon, resp. priebeh dobrovoľnej dražby. … To znamená, že ak je na vykonanie záznamu predložený návrh, prílohou ktorého je notárske osvedčenie o vykonaní dobrovoľnej dražby a z jeho obsahu, ale predovšetkým zo zápisu v katastri nehnuteľností vyplýva, že sa jedná o výkon prednostného záložného práva, má orgán katastra (pri splnení zákonom ustanovených podmienok) povinnosť nielen zapísať do katastra nehnuteľností vlastníctvo vydražiteľa nadobudnuté dobrovoľnou dražbou, ale i vymazať prípadné ostatné záložné práva a to aj v prípade, ak formálne takýto ich výmaz nebol v návrhu na vykonanie záznamu požadovaný.“
+
 ### § 21 — Zmarenie a neplatnosť dražby
 
 **Znenie predpisu:**
@@ -78,6 +83,12 @@ Odsek 6 vylučuje neplatnosť z dôvodu oneskoreného začatia dražby spôsoben
 
 Príklad: Dlžník zistí štyri mesiace po príklepe, že oznámenie o dražbe mu nebolo zaslané. Ak nejde o výnimku spojenú s trestným činom, jeho právo domáhať sa určenia neplatnosti už zaniklo; môže sa však domáhať náhrady škody (§ 33).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/159/2020](https://obcan.justice.sk/content/public/item/65d1065d-4503-4ee3-a77c-cfe23abd7dc5) — 7. 12. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-159-2020.md)
+  > „Výkladom ustanovenia § 21 ods. 2 vety prvej zákona č. 527/2002 Z. z. v znení účinnom do 31. mája 2014 možno dospieť k záveru, že zákon stanovuje iba lehotu na podanie žaloby, nestanovuje však žiadnu lehotu na uplatnenie jednotlivých dôvodov neplatnosti dražby, do uplynutia ktorej je možné na ne prihliadnuť. Zákon totiž stanovuje lehotu na uplatnenie si práva prostredníctvom podania žaloby, nie na prednes skutkových okolností týkajúcich sa dobrovoľnej dražby a ich dopĺňanie v priebehu konania.“
+  *Poznámka:* Rozhodnutie vykladá § 21 ods. 2 v znení účinnom do 31. 5. 2014.
+
 ### § 22 — Opakovaná dražba
 
 **Znenie predpisu:**
@@ -101,6 +112,15 @@ Opakovanú dražbu nemožno vykonať, ak dražobník upustil od dražby (§ 19) 
 Odsek 4 skracuje publikačné lehoty: oznámenie o opakovanej dražbe s náležitosťami podľa § 17 ods. 1 písm. a) až f) sa uverejní v registri dražieb a zašle osobám podľa § 17 ods. 5 najmenej desať dní pred začatím. Ostatné ustanovenia § 17 sa použijú primerane.
 
 Príklad: Na prvej dražbe pozemku nikto nepodal ani znížené najnižšie podanie. Navrhovateľ uzavrie s tým istým dražobníkom do desiatich dní od doručenia zápisnice zmluvu o opakovanej dražbe s nižším najnižším podaním.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/178/2018](https://obcan.justice.sk/content/public/item/00bb6619-28fe-4504-81ec-16ec496dd143) — 27. 3. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-178-2018.md)
+  > „Inštitút opakovanej dražby predstavuje základ pre zjednodušený proces draženia veci, ktorá nebola úspešne vydražená v prvom kole dražby.“
+  >
+  > „Opakovaná dražba je však vylúčená, ak od prvej dražby dražobník upustil alebo ak bola dražba určená za neplatnú.“
+  >
+  > „Možno teda uzavrieť, že ak opakovaná dražba bola vykonaná (a nadväzovala) na pôvodnú dražbu, ktorú súd prejudiciálne vyhodnotil ako neplatnú, je neplatná i táto opakovaná dražba, práve pre jej rozpor s ust. § 22 ods. 2 zákona o dražbách.“
 
 ### § 23 — Spoločná dražba
 
@@ -251,6 +271,13 @@ Prechod práva nenastane, ak je vydražiteľom osoba povinná zapísať sa do re
 Pri vydražení podniku (ods. 2) prechádzajú na vydražiteľa všetky práva a záväzky vrátane pracovnoprávnych vzťahov, oprávnenie používať obchodné meno spojené s podnikom (ak to nie je v rozpore so zákonom alebo s právom tretej osoby) a práva z priemyselného a iného duševného vlastníctva týkajúce sa podnikateľskej činnosti, ak to neodporuje ich povahe alebo licenčnej zmluve. Pri časti podniku prechádzajú práva a záväzky, ktoré sa jej týkajú.
 
 Odsek 3 zakladá ručenie pôvodného vlastníka podniku za záväzky, ktoré prešli na vydražiteľa. Veritelia podniku tak nestrácajú pôvodného dlžníka a získavajú ďalšiu osobu, ktorá im zodpovedá.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2MCdo/20/2011](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) — 18. 12. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2MCdo-20-2011.md)
+  > „Dovolací súd uvádza, že názory o originárnej povahe nadobúdania vlastníckeho práva v dobrovoľnej dražbe zrejme nachádzajú svoju oporu aj v paralele … s ustanovením § 150 ods. 2 Exekučného poriadku. Pritom príklep v dražbe v rámci exekučného konania bol už judikatúrou (porovnaj napr. II. ÚS 289/08) označený za spôsob originárneho nadobúdania vlastníckeho práva (dobromyseľným) vydražiteľom. Takáto paralela však neobstojí. Okrem principiálneho rozdielu medzi povahou dražby v rámci exekučného konania, konanej súdnym exekútorom ako vykonávateľom verejnej moci (§ 2 Exekučného poriadku) pod dozorom exekučného súdu (§ 148 Exekučného poriadku), je podstatný rozdiel v zákonnej úprave.“
+- *NSS SR* [7Svk/31/2022](https://obcan.justice.sk/content/public/item/0a035252-faa1-4455-acc2-46d6b3bd4810) — 29. 10. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-31-2022.md)
+  > „O takýto vznik vlastníctva ide aj pri dobrovoľnej dražbe podľa zákona č. 527/2002 Z. z. … Pokiaľ je uskutočnenie dobrovoľnej dražby spojené s výkonom prednostného záložného práva (§ 7 ods. 1 zákona č. 527/2002 Z. z.), potom je vznik vlastníctva vydražiteľa ex lege spojený so zánikom záložných práv ostatných záložných veriteľov, a to s odkazom na znenie prvej vety § 151ma ods. 3 Občianskeho zákonníka“
 
 ### § 28 — Potvrdenie o nadobudnutí vlastníctva
 

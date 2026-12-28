@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár obsahuje doslovné znenie každého ustanovenia a jeho vecný výklad: účel a funkciu ustanovenia, rozbor jednotlivých odsekov a písmen, väzby na iné ustanovenia zákona, praktické dopady a výkladové otázky, prípadne krátky fiktívny príklad. Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; výklad vznikol bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie.** Iné predpisy sa uvádzajú len tak, ako ich spomína zákon alebo jeho poznámky pod čiarou.
+Komentár obsahuje doslovné znenie každého ustanovenia a jeho vecný výklad: účel a funkciu ustanovenia, rozbor jednotlivých odsekov a písmen, väzby na iné ustanovenia zákona, praktické dopady a výkladové otázky, prípadne krátky fiktívny príklad. Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; výklad vznikol bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy sa uvádzajú len tak, ako ich spomína zákon alebo jeho poznámky pod čiarou.
 
 ## Základné údaje
 
