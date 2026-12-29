@@ -381,6 +381,13 @@ Ak predchádzajúci vlastník predmet vydražiteľovi neodovzdal alebo odmieta s
 
 Odseky 3 a 4 riešia dôsledky neplatnosti dražby (§ 21). Každý, kto prevzal výťažok, musí ho bezodkladne vrátiť vydražiteľovi. Dražobník musí na výzvu vydražiteľa oznámiť, aké sumy odovzdal záložnému veriteľovi a dlžníkovi alebo zložil do notárskej úschovy, aby vydražiteľ vedel, od koho plnenie žiadať. Právo na náhradu škody nie je dotknuté. Vzájomné vrátenie plnení medzi predchádzajúcim vlastníkom a vydražiteľom sa riadi zásadou súčasného plnenia: splnenia sa môže domáhať len ten, kto svoj záväzok splnil skôr alebo je pripravený ho splniť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/205/2017](https://www.nsud.sk/data/att/65a/538031.720eab.pdf) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-205-2017.md)
+  > „V zmysle § 32 ods. 3 zákona č. 527/2002 Z. z. právoplatnosťou rozhodnutia o určení neplatnosti dražby vzniklo žalobcom zo zákona subjektívne právo na bezodkladné vrátenie výťažku dražby voči osobám (subjektom), ktoré tento výťažok prevzali. Existencia takejto pohľadávky na vrátenie výťažku dražby pozostávajúceho zo zaplatenej ceny predmetu dražby, majúcej právny základ priamo v zákone zároveň vylučovala, aby zaplatená cena predmetu dražby bola bez ďalšieho posudzovaná ako škoda.“
+  >
+  > „§ 32 ods. 3 zákona č. 527/2002 Z. z. je založený na rovnakom princípe, ako ustanovenia Občianskeho zákonníka o bezdôvodnom obohatení.“
+
 ### § 33 — Osobitná zodpovednosť
 
 **Znenie predpisu:**

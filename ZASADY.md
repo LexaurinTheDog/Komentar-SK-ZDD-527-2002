@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [527/2002 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2002/527/)
 
-Vyťažených bolo 18 judikatúrnych téz z 14 miestnych rozhodnutí.
+Vyťažených bolo 19 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -92,3 +92,10 @@ Vyťažených bolo 18 judikatúrnych téz z 14 miestnych rozhodnutí.
   > „Dovolací súd uvádza, že názory o originárnej povahe nadobúdania vlastníckeho práva v dobrovoľnej dražbe zrejme nachádzajú svoju oporu aj v paralele … s ustanovením § 150 ods. 2 Exekučného poriadku. Pritom príklep v dražbe v rámci exekučného konania bol už judikatúrou (porovnaj napr. II. ÚS 289/08) označený za spôsob originárneho nadobúdania vlastníckeho práva (dobromyseľným) vydražiteľom. Takáto paralela však neobstojí. Okrem principiálneho rozdielu medzi povahou dražby v rámci exekučného konania, konanej súdnym exekútorom ako vykonávateľom verejnej moci (§ 2 Exekučného poriadku) pod dozorom exekučného súdu (§ 148 Exekučného poriadku), je podstatný rozdiel v zákonnej úprave.“
 - *NSS SR* [7Svk/31/2022](judikatura/NSS-SR-7Svk-31-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/0a035252-faa1-4455-acc2-46d6b3bd4810)) — 29. 10. 2024, rozsudok, citovaná pasáž
   > „O takýto vznik vlastníctva ide aj pri dobrovoľnej dražbe podľa zákona č. 527/2002 Z. z. … Pokiaľ je uskutočnenie dobrovoľnej dražby spojené s výkonom prednostného záložného práva (§ 7 ods. 1 zákona č. 527/2002 Z. z.), potom je vznik vlastníctva vydražiteľa ex lege spojený so zánikom záložných práv ostatných záložných veriteľov, a to s odkazom na znenie prvej vety § 151ma ods. 3 Občianskeho zákonníka“
+
+### [§ 32 — Odovzdanie výťažku dražby](02-priebeh-drazby-a-jej-ucinky.md)
+
+- *NS SR* [6Cdo/205/2017](judikatura/NS-SR-6Cdo-205-2017.md) ([plný text](https://www.nsud.sk/data/att/65a/538031.720eab.pdf)) — 27. 9. 2018, rozsudok, citovaná pasáž
+  > „V zmysle § 32 ods. 3 zákona č. 527/2002 Z. z. právoplatnosťou rozhodnutia o určení neplatnosti dražby vzniklo žalobcom zo zákona subjektívne právo na bezodkladné vrátenie výťažku dražby voči osobám (subjektom), ktoré tento výťažok prevzali. Existencia takejto pohľadávky na vrátenie výťažku dražby pozostávajúceho zo zaplatenej ceny predmetu dražby, majúcej právny základ priamo v zákone zároveň vylučovala, aby zaplatená cena predmetu dražby bola bez ďalšieho posudzovaná ako škoda.“
+  >
+  > „§ 32 ods. 3 zákona č. 527/2002 Z. z. je založený na rovnakom princípe, ako ustanovenia Občianskeho zákonníka o bezdôvodnom obohatení.“
