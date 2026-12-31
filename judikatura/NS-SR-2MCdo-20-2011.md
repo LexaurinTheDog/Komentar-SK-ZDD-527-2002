@@ -6,7 +6,7 @@
 | Spisová značka | 2MCdo/20/2011 |
 | ECLI | ECLI:SK:NSSR:2012:2107209406.1 |
 | Dátum rozhodnutia | 18. 12. 2012 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2002/527/20090101.html#paragraf-27) |
 

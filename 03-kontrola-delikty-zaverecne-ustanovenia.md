@@ -272,6 +272,10 @@ Zákon tak poskytol ročné prechodné obdobie na splnenie nových podmienok pre
 
 Prechodné ustanovenie súvisí so zmenami zákona účinnými od 1. januára 2008. Dražby, o ktorých vykonaní bola uzavretá zmluva (§ 16) pred týmto dňom, ako aj vzťahy s nimi súvisiace, sa dokončia podľa doterajších predpisov. Rozhodujúcim momentom je teda uzavretie zmluvy o vykonaní dražby, nie vyhlásenie dražby. S rovnakým obdobím súvisí aj označenie prílohy zákona, ktorá uvádza znenie zákona č. 568/2007 Z. z.
 
+**Rozhodujúci čas pri vrátení výťažku neplatnej dražby.** Dražba sa uskutočnila v roku 2006. Rozsudok o jej neplatnosti však nadobudol právoplatnosť až 23. októbra 2008. Najvyšší súd odlíšil dokončenie dražby a vzťahy existujúce pri zmene zákona od nového nároku, ktorý vznikol až právoplatnosťou rozsudku. Na vrátenie výťažku preto použil § 32 ods. 3 v znení účinnom 23. októbra 2008. Skoršie uzavretie zmluvy o vykonaní dražby samo osebe neodôvodňovalo použitie predchádzajúceho znenia na tento nárok (bod 14).
+
+*NS SR, uznesenie zo dňa 27. 9. 2018, [6Cdo/205/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=135092), ECLI:SK:NSSR:2018:1210218868.1.*
+
 ### § 36b — Prechodné ustanovenia k úpravám účinným od 1. júna 2014
 
 **Znenie predpisu:**
