@@ -14,7 +14,7 @@ Vyťažených bolo 19 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 ### [§ 2 — Vymedzenie základných pojmov](01-vseobecne-ustanovenia-a-priprava-drazby.md)
 
-- *NS SR* [1Cdo/118/2017](judikatura/NS-SR-1Cdo-118-2017.md) ([plný text](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf)) — 28. 1. 2020, rozsudok, citovaná pasáž
+- *NS SR* [1Cdo/118/2017](judikatura/NS-SR-1Cdo-118-2017.md) ([plný text](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf)) — 28. 1. 2020, uznesenie, citovaná pasáž
   > „V tejto súvislosti dovolací súd zdôrazňuje, že úspešnosť dobrovoľnej dražby vzhľadom na cieľ, ktorý sa ňou sleduje … je závislá od podmienok, za akých je vykonávaná. Jednou z týchto podmienok je aj dostatočná informovanosť čo najširšieho okruhu osôb o jej konaní, a tiež vhodne stanovené miesto, dátum a čas tak, aby sa dražby mohli zúčastniť všetci potencionálni záujemcovia o draženie, rovnako ako verejnosť; samotná vzdialenosť miesta konania dražby od miesta draženej nehnuteľnosti nemusí byť vždy dôvodom vyslovenia neplatnosti dražby, ale dôvodom jej neplatnosti bude vždy vtedy, ak takáto vzdialenosť viedla, prípadne spôsobila ohrozenie alebo porušenie práv dražbou dotknutých osôb, a to napríklad tak, že im hoci len nepriamo znemožnila účasť na dobrovoľnej dražbe, t. j. ak táto vzdialenosť bola neprimeraná od draženej nehnuteľnosti (porovnaj 8 Cdo 58/2018).“
 - *NS SR* [2Cdo/60/2023](judikatura/NS-SR-2Cdo-60-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/d9569bf4-1085-4a95-9e32-5ec594534420)) — 30. 7. 2025, rozsudok, citovaná pasáž
   > „Dobrovoľná dražba … má byť verejná tak z hľadiska možnosti účasti všetkých potenciálnych záujemcov o draženie, ako aj z hľadiska účasti verejnosti. Prístup verejnosti do dražobnej miestnosti nesmie byť obmedzený tak, aby musela prekonať prekážku spôsobilú odradiť ju od vstupu do tejto miestnosti. Ak ide o dobrovoľnú dražbu nehnuteľnosti určenej na bývanie, je spravidla v rozpore s požiadavkou primeranosti a vhodnosti stanovenia podmienok dražby také určenie miesta konania dražby, ktoré v dôsledku jeho neprimerane veľkej vzdialenosti od draženej nehnuteľnosti obmedzí možnosť účasti na dražbe tých záujemcov, pre ktorých môže byť geografická poloha nehnuteľnosti rozhodujúca.“
@@ -28,7 +28,7 @@ Vyťažených bolo 19 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 ### [§ 9 — Licitátor](01-vseobecne-ustanovenia-a-priprava-drazby.md)
 
-- *NS SR* [2MCdo/20/2011](judikatura/NS-SR-2MCdo-20-2011.md) ([plný text](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911)) — 18. 12. 2012, rozsudok, citovaná pasáž
+- *NS SR* [2MCdo/20/2011](judikatura/NS-SR-2MCdo-20-2011.md) ([plný text](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911)) — 18. 12. 2012, uznesenie, citovaná pasáž
   > „Príklep v dobrovoľnej dražbe udeľuje licitátor, ktorým je podľa … zamestnanec dražobníka, ktorý je oprávnený robiť na dražbe úkony v mene a na účet dražobníka. Dražobník je podľa § 6 ods. 1 až 3 tohto zákona podnikateľom, ktorý organizovanie dobrovoľných dražieb vykonáva ako svoje podnikanie na základe živnostenského oprávnenia. Z uvedených dvoch ustanovení je zrejmé, že činnosť licitátora a dražobníka pri dražbe je činnosťou súkromnoprávneho charakteru (obaja nevykonávajú verejnú moc).“
 
 ### [§ 10 — Zasielanie a doručovanie písomností a zasielanie peňažných čiastok](01-vseobecne-ustanovenia-a-priprava-drazby.md)
@@ -40,7 +40,7 @@ Vyťažených bolo 19 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 ### [§ 11 — Ďalšie podmienky postupu pri dražbách](01-vseobecne-ustanovenia-a-priprava-drazby.md)
 
-- *NS SR* [1Cdo/118/2017](judikatura/NS-SR-1Cdo-118-2017.md) ([plný text](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf)) — 28. 1. 2020, rozsudok, citovaná pasáž
+- *NS SR* [1Cdo/118/2017](judikatura/NS-SR-1Cdo-118-2017.md) ([plný text](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf)) — 28. 1. 2020, uznesenie, citovaná pasáž
   > „Najvyšší súd už judikoval vo svojich rozhodnutiach sp. zn. 4 Cdo 100/2012 a sp. zn. 3 Cdo 401/2014, že ak je miesto dobrovoľnej dražby príliš vzdialené od draženej nehnuteľnosti, je to dôvod neplatnosti takejto dražby, pretože tým dochádza k zásadnému obmedzeniu účasti na dražbe.“
 - *NS SR* [2Cdo/200/2022](judikatura/NS-SR-2Cdo-200-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/84c00810-8abc-464d-ba29-600847ef24db)) — 29. 10. 2024, uznesenie, citovaná pasáž
   > „Prenos dôkaznej povinnosti zo žalobcu na žalovaného v prípade splnenia povinnosti dražobníka podľa … nebol namieste; z tvrdení žalovaného 2/ vyplýva, že svoju povinnosť splnil, oznámenie o dražbe zaslal obecnému úradu, svoje tvrdenie preukázal listinným dôkazom. Dovolací súd len dodáva, že podľa § 11 ods. 4 posledná veta zákona č. 527/2002 Z. z. obec je povinná bezodplatne a bezodkladne takéto oznámenie zverejniť.“
@@ -88,14 +88,14 @@ Vyťažených bolo 19 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 ### [§ 27 — Nadobudnutie vlastníctva alebo iného práva](02-priebeh-drazby-a-jej-ucinky.md)
 
-- *NS SR* [2MCdo/20/2011](judikatura/NS-SR-2MCdo-20-2011.md) ([plný text](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911)) — 18. 12. 2012, rozsudok, citovaná pasáž
+- *NS SR* [2MCdo/20/2011](judikatura/NS-SR-2MCdo-20-2011.md) ([plný text](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911)) — 18. 12. 2012, uznesenie, citovaná pasáž
   > „Dovolací súd uvádza, že názory o originárnej povahe nadobúdania vlastníckeho práva v dobrovoľnej dražbe zrejme nachádzajú svoju oporu aj v paralele … s ustanovením § 150 ods. 2 Exekučného poriadku. Pritom príklep v dražbe v rámci exekučného konania bol už judikatúrou (porovnaj napr. II. ÚS 289/08) označený za spôsob originárneho nadobúdania vlastníckeho práva (dobromyseľným) vydražiteľom. Takáto paralela však neobstojí. Okrem principiálneho rozdielu medzi povahou dražby v rámci exekučného konania, konanej súdnym exekútorom ako vykonávateľom verejnej moci (§ 2 Exekučného poriadku) pod dozorom exekučného súdu (§ 148 Exekučného poriadku), je podstatný rozdiel v zákonnej úprave.“
 - *NSS SR* [7Svk/31/2022](judikatura/NSS-SR-7Svk-31-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/0a035252-faa1-4455-acc2-46d6b3bd4810)) — 29. 10. 2024, rozsudok, citovaná pasáž
   > „O takýto vznik vlastníctva ide aj pri dobrovoľnej dražbe podľa zákona č. 527/2002 Z. z. … Pokiaľ je uskutočnenie dobrovoľnej dražby spojené s výkonom prednostného záložného práva (§ 7 ods. 1 zákona č. 527/2002 Z. z.), potom je vznik vlastníctva vydražiteľa ex lege spojený so zánikom záložných práv ostatných záložných veriteľov, a to s odkazom na znenie prvej vety § 151ma ods. 3 Občianskeho zákonníka“
 
 ### [§ 32 — Odovzdanie výťažku dražby](02-priebeh-drazby-a-jej-ucinky.md)
 
-- *NS SR* [6Cdo/205/2017](judikatura/NS-SR-6Cdo-205-2017.md) ([plný text](https://www.nsud.sk/data/att/65a/538031.720eab.pdf)) — 27. 9. 2018, rozsudok, citovaná pasáž
+- *NS SR* [6Cdo/205/2017](judikatura/NS-SR-6Cdo-205-2017.md) ([plný text](https://www.nsud.sk/data/att/65a/538031.720eab.pdf)) — 27. 9. 2018, uznesenie, citovaná pasáž
   > „V zmysle § 32 ods. 3 zákona č. 527/2002 Z. z. právoplatnosťou rozhodnutia o určení neplatnosti dražby vzniklo žalobcom zo zákona subjektívne právo na bezodkladné vrátenie výťažku dražby voči osobám (subjektom), ktoré tento výťažok prevzali. Existencia takejto pohľadávky na vrátenie výťažku dražby pozostávajúceho zo zaplatenej ceny predmetu dražby, majúcej právny základ priamo v zákone zároveň vylučovala, aby zaplatená cena predmetu dražby bola bez ďalšieho posudzovaná ako škoda.“
   >
   > „§ 32 ods. 3 zákona č. 527/2002 Z. z. je založený na rovnakom princípe, ako ustanovenia Občianskeho zákonníka o bezdôvodnom obohatení.“

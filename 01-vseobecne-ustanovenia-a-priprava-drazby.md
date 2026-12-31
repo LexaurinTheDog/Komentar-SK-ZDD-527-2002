@@ -64,7 +64,7 @@ Zmarenie dražby (písm. j) je viazané výlučne na neuhradenie ceny vydražite
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [1Cdo/118/2017](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf) — 28. 1. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-118-2017.md)
+- *NS SR* [1Cdo/118/2017](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf) — 28. 1. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-118-2017.md)
   > „V tejto súvislosti dovolací súd zdôrazňuje, že úspešnosť dobrovoľnej dražby vzhľadom na cieľ, ktorý sa ňou sleduje … je závislá od podmienok, za akých je vykonávaná. Jednou z týchto podmienok je aj dostatočná informovanosť čo najširšieho okruhu osôb o jej konaní, a tiež vhodne stanovené miesto, dátum a čas tak, aby sa dražby mohli zúčastniť všetci potencionálni záujemcovia o draženie, rovnako ako verejnosť; samotná vzdialenosť miesta konania dražby od miesta draženej nehnuteľnosti nemusí byť vždy dôvodom vyslovenia neplatnosti dražby, ale dôvodom jej neplatnosti bude vždy vtedy, ak takáto vzdialenosť viedla, prípadne spôsobila ohrozenie alebo porušenie práv dražbou dotknutých osôb, a to napríklad tak, že im hoci len nepriamo znemožnila účasť na dobrovoľnej dražbe, t. j. ak táto vzdialenosť bola neprimeraná od draženej nehnuteľnosti (porovnaj 8 Cdo 58/2018).“
 - *NS SR* [2Cdo/60/2023](https://obcan.justice.sk/content/public/item/d9569bf4-1085-4a95-9e32-5ec594534420) — 30. 7. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-60-2023.md)
   > „Dobrovoľná dražba … má byť verejná tak z hľadiska možnosti účasti všetkých potenciálnych záujemcov o draženie, ako aj z hľadiska účasti verejnosti. Prístup verejnosti do dražobnej miestnosti nesmie byť obmedzený tak, aby musela prekonať prekážku spôsobilú odradiť ju od vstupu do tejto miestnosti. Ak ide o dobrovoľnú dražbu nehnuteľnosti určenej na bývanie, je spravidla v rozpore s požiadavkou primeranosti a vhodnosti stanovenia podmienok dražby také určenie miesta konania dražby, ktoré v dôsledku jeho neprimerane veľkej vzdialenosti od draženej nehnuteľnosti obmedzí možnosť účasti na dražbe tých záujemcov, pre ktorých môže byť geografická poloha nehnuteľnosti rozhodujúca.“
@@ -282,7 +282,7 @@ Odsek 3 demonštratívne vymenúva úkony licitátora: otvorenie dražby (§ 2 p
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2MCdo/20/2011](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) — 18. 12. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2MCdo-20-2011.md)
+- *NS SR* [2MCdo/20/2011](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) — 18. 12. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2MCdo-20-2011.md)
   > „Príklep v dobrovoľnej dražbe udeľuje licitátor, ktorým je podľa … zamestnanec dražobníka, ktorý je oprávnený robiť na dražbe úkony v mene a na účet dražobníka. Dražobník je podľa § 6 ods. 1 až 3 tohto zákona podnikateľom, ktorý organizovanie dobrovoľných dražieb vykonáva ako svoje podnikanie na základe živnostenského oprávnenia. Z uvedených dvoch ustanovení je zrejmé, že činnosť licitátora a dražobníka pri dražbe je činnosťou súkromnoprávneho charakteru (obaja nevykonávajú verejnú moc).“
 
 #### DRUHÁ ČASŤ — DRAŽBA
@@ -349,7 +349,7 @@ Príklad: Dražobník dražiaci rodinný dom v obci zverejní 15 dní vopred ozn
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [1Cdo/118/2017](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf) — 28. 1. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-118-2017.md)
+- *NS SR* [1Cdo/118/2017](https://www.nsud.sk/data/att/0ef/516719.a3acc9.pdf) — 28. 1. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-118-2017.md)
   > „Najvyšší súd už judikoval vo svojich rozhodnutiach sp. zn. 4 Cdo 100/2012 a sp. zn. 3 Cdo 401/2014, že ak je miesto dobrovoľnej dražby príliš vzdialené od draženej nehnuteľnosti, je to dôvod neplatnosti takejto dražby, pretože tým dochádza k zásadnému obmedzeniu účasti na dražbe.“
 - *NS SR* [2Cdo/200/2022](https://obcan.justice.sk/content/public/item/84c00810-8abc-464d-ba29-600847ef24db) — 29. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-200-2022.md)
   > „Prenos dôkaznej povinnosti zo žalobcu na žalovaného v prípade splnenia povinnosti dražobníka podľa … nebol namieste; z tvrdení žalovaného 2/ vyplýva, že svoju povinnosť splnil, oznámenie o dražbe zaslal obecnému úradu, svoje tvrdenie preukázal listinným dôkazom. Dovolací súd len dodáva, že podľa § 11 ods. 4 posledná veta zákona č. 527/2002 Z. z. obec je povinná bezodplatne a bezodkladne takéto oznámenie zverejniť.“

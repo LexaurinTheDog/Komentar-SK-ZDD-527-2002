@@ -6,14 +6,14 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 15 rozhodnutí,
 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
-| NS SR | [1Cdo/118/2017](NS-SR-1Cdo-118-2017.md) | 28. 1. 2020 | rozsudok | § 11; § 2 | [NS-SR-1Cdo-118-2017.md](NS-SR-1Cdo-118-2017.md) |
+| NS SR | [1Cdo/118/2017](NS-SR-1Cdo-118-2017.md) | 28. 1. 2020 | uznesenie | § 11; § 2 | [NS-SR-1Cdo-118-2017.md](NS-SR-1Cdo-118-2017.md) |
 | NS SR | [2Cdo/200/2022](NS-SR-2Cdo-200-2022.md) | 29. 10. 2024 | uznesenie | § 11 | [NS-SR-2Cdo-200-2022.md](NS-SR-2Cdo-200-2022.md) |
 | NS SR | [2Cdo/210/2021](NS-SR-2Cdo-210-2021.md) | 30. 1. 2024 | uznesenie | § 7 | [NS-SR-2Cdo-210-2021.md](NS-SR-2Cdo-210-2021.md) |
 | NS SR | [2Cdo/60/2023](NS-SR-2Cdo-60-2023.md) | 30. 7. 2025 | rozsudok | § 2 | [NS-SR-2Cdo-60-2023.md](NS-SR-2Cdo-60-2023.md) |
-| NS SR | [2MCdo/20/2011](NS-SR-2MCdo-20-2011.md) | 18. 12. 2012 | rozsudok | § 27; § 9 | [NS-SR-2MCdo-20-2011.md](NS-SR-2MCdo-20-2011.md) |
+| NS SR | [2MCdo/20/2011](NS-SR-2MCdo-20-2011.md) | 18. 12. 2012 | uznesenie | § 27; § 9 | [NS-SR-2MCdo-20-2011.md](NS-SR-2MCdo-20-2011.md) |
 | NS SR | [5Cdo/117/2018](NS-SR-5Cdo-117-2018.md) | 22. 4. 2021 | rozsudok | § 12 | [NS-SR-5Cdo-117-2018.md](NS-SR-5Cdo-117-2018.md) |
 | NS SR | [6Cdo/159/2020](NS-SR-6Cdo-159-2020.md) | 7. 12. 2022 | rozsudok | § 21 | [NS-SR-6Cdo-159-2020.md](NS-SR-6Cdo-159-2020.md) |
-| NS SR | [6Cdo/205/2017](NS-SR-6Cdo-205-2017.md) | 27. 9. 2018 | rozsudok | § 32 | [NS-SR-6Cdo-205-2017.md](NS-SR-6Cdo-205-2017.md) |
+| NS SR | [6Cdo/205/2017](NS-SR-6Cdo-205-2017.md) | 27. 9. 2018 | uznesenie | § 32 | [NS-SR-6Cdo-205-2017.md](NS-SR-6Cdo-205-2017.md) |
 | NS SR | [6Cdo/66/2019](NS-SR-6Cdo-66-2019.md) | 28. 8. 2020 | uznesenie | § 17; § 14 | [NS-SR-6Cdo-66-2019.md](NS-SR-6Cdo-66-2019.md) |
 | NS SR | [6Cdo/82/2023](NS-SR-6Cdo-82-2023.md) | 11. 12. 2025 | uznesenie | § 19 | [NS-SR-6Cdo-82-2023.md](NS-SR-6Cdo-82-2023.md) |
 | NS SR | [7Cdo/115/2023](NS-SR-7Cdo-115-2023.md) | 13. 12. 2023 | uznesenie | § 7 | [NS-SR-7Cdo-115-2023.md](NS-SR-7Cdo-115-2023.md) |

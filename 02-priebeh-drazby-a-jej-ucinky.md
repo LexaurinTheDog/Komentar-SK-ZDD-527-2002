@@ -89,6 +89,22 @@ Príklad: Dlžník zistí štyri mesiace po príklepe, že oznámenie o dražbe 
   > „Výkladom ustanovenia § 21 ods. 2 vety prvej zákona č. 527/2002 Z. z. v znení účinnom do 31. mája 2014 možno dospieť k záveru, že zákon stanovuje iba lehotu na podanie žaloby, nestanovuje však žiadnu lehotu na uplatnenie jednotlivých dôvodov neplatnosti dražby, do uplynutia ktorej je možné na ne prihliadnuť. Zákon totiž stanovuje lehotu na uplatnenie si práva prostredníctvom podania žaloby, nie na prednes skutkových okolností týkajúcich sa dobrovoľnej dražby a ich dopĺňanie v priebehu konania.“
   *Poznámka:* Rozhodnutie vykladá § 21 ods. 2 v znení účinnom do 31. 5. 2014.
 
+**Lehota na napadnutie dražby a hranice dovolacieho prieskumu.** Pri dražbe z 23. septembra 2011 súdy nižších stupňov vychádzali z trojmesačnej lehoty podľa vtedajšieho odseku 2. Súvislosť dôvodov neplatnosti so spáchaním trestného činu nepovažovali za preukázanú. Najvyšší súd zaradil spor o dĺžku lehoty a podmienky výnimky medzi otázky právneho posúdenia. Pri skúmaní prípustnosti dovolania podľa § 420 písm. f) CSP nerozhodol o vecnej správnosti tohto výkladu (body 2, 3.4, 3.5 a 26.1 až 26.3).
+
+*NS SR, uznesenie zo dňa 17. 1. 2019, [3Cdo/156/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133031), ECLI:SK:NSSR:2019:1113220699.1.*
+
+**Význam dokladu o podaní trestného oznámenia.** Keď žalobca v odvolacom konaní doložil podanie trestného oznámenia na znalca, odvolací súd uložil okresnému súdu znovu preskúmať súvislosť dôvodov neplatnosti s trestným činom. Otázku použitia výnimky z trojmesačnej lehoty ponechal otvorenú (body 12 a 13).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 8. 11. 2017, [15Co/222/2017](https://obcan.justice.sk/content/public/item/d540cded-43a9-4a71-9f55-98637598449d), ECLI:SK:KSBB:2017:6816205994.3.*
+
+**Výsledok preverenia oznámenia po vrátení veci.** Okresný súd preveril, ako sa skončilo konanie o oznámení týkajúcom sa znaleckého posudku. Zohľadnil jeho právoplatné odmietnutie a v tomto spore nezistil súvislosť dôvodov neplatnosti dražby so spáchaním trestného činu. Žalobu podanú po uplynutí troch mesiacov zamietol (bod 37).
+
+*Okresný súd Revúca, rozsudok zo dňa 12. 10. 2018, [4C/183/2016](https://obcan.justice.sk/content/public/item/47384008-59f1-4711-9ed7-c5aaefb74cba), ECLI:SK:OSRA:2018:6816205994.17.*
+
+**Spoločné posúdenie predpokladov výnimky.** Krajský súd pri preskúmaní druhého rozsudku spojil požiadavku súvislosti dôvodov neplatnosti s trestným činom s požiadavkou trvalého pobytu predchádzajúceho vlastníka v draženom dome alebo byte v čase príklepu. Po doplnení dokazovania potvrdil zamietnutie žaloby pre márne uplynutie prekluzívnej lehoty (bod 20).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 30. 10. 2019, [15Co/49/2019](https://obcan.justice.sk/content/public/item/22f71cae-2d96-48c8-86a9-b355658055e1), ECLI:SK:KSBB:2019:6816205994.4.*
+
 ### § 22 — Opakovaná dražba
 
 **Znenie predpisu:**
@@ -274,10 +290,14 @@ Odsek 3 zakladá ručenie pôvodného vlastníka podniku za záväzky, ktoré pr
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2MCdo/20/2011](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) — 18. 12. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2MCdo-20-2011.md)
+- *NS SR* [2MCdo/20/2011](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) — 18. 12. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2MCdo-20-2011.md)
   > „Dovolací súd uvádza, že názory o originárnej povahe nadobúdania vlastníckeho práva v dobrovoľnej dražbe zrejme nachádzajú svoju oporu aj v paralele … s ustanovením § 150 ods. 2 Exekučného poriadku. Pritom príklep v dražbe v rámci exekučného konania bol už judikatúrou (porovnaj napr. II. ÚS 289/08) označený za spôsob originárneho nadobúdania vlastníckeho práva (dobromyseľným) vydražiteľom. Takáto paralela však neobstojí. Okrem principiálneho rozdielu medzi povahou dražby v rámci exekučného konania, konanej súdnym exekútorom ako vykonávateľom verejnej moci (§ 2 Exekučného poriadku) pod dozorom exekučného súdu (§ 148 Exekučného poriadku), je podstatný rozdiel v zákonnej úprave.“
 - *NSS SR* [7Svk/31/2022](https://obcan.justice.sk/content/public/item/0a035252-faa1-4455-acc2-46d6b3bd4810) — 29. 10. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-31-2022.md)
   > „O takýto vznik vlastníctva ide aj pri dobrovoľnej dražbe podľa zákona č. 527/2002 Z. z. … Pokiaľ je uskutočnenie dobrovoľnej dražby spojené s výkonom prednostného záložného práva (§ 7 ods. 1 zákona č. 527/2002 Z. z.), potom je vznik vlastníctva vydražiteľa ex lege spojený so zánikom záložných práv ostatných záložných veriteľov, a to s odkazom na znenie prvej vety § 151ma ods. 3 Občianskeho zákonníka“
+
+**Súbeh návrhov na určenie vlastníctva a neplatnosti dražby.** Pri zaplatení celej ceny súd viazal prechod vlastníctva na deň príklepu. Po zániku práva domáhať sa určenia neplatnosti dražby podľa § 21 ods. 2 žalobca neuspel ani s návrhom na určenie vlastníctva. Súd vysvetlil, prečo platnosť dražby nemohol vyriešiť v inom konaní (bod 38).
+
+*Okresný súd Revúca, rozsudok zo dňa 12. 10. 2018, [4C/183/2016](https://obcan.justice.sk/content/public/item/47384008-59f1-4711-9ed7-c5aaefb74cba), ECLI:SK:OSRA:2018:6816205994.17.*
 
 ### § 28 — Potvrdenie o nadobudnutí vlastníctva
 
@@ -383,10 +403,18 @@ Odseky 3 a 4 riešia dôsledky neplatnosti dražby (§ 21). Každý, kto prevzal
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [6Cdo/205/2017](https://www.nsud.sk/data/att/65a/538031.720eab.pdf) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-205-2017.md)
+- *NS SR* [6Cdo/205/2017](https://www.nsud.sk/data/att/65a/538031.720eab.pdf) — 27. 9. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-205-2017.md)
   > „V zmysle § 32 ods. 3 zákona č. 527/2002 Z. z. právoplatnosťou rozhodnutia o určení neplatnosti dražby vzniklo žalobcom zo zákona subjektívne právo na bezodkladné vrátenie výťažku dražby voči osobám (subjektom), ktoré tento výťažok prevzali. Existencia takejto pohľadávky na vrátenie výťažku dražby pozostávajúceho zo zaplatenej ceny predmetu dražby, majúcej právny základ priamo v zákone zároveň vylučovala, aby zaplatená cena predmetu dražby bola bez ďalšieho posudzovaná ako škoda.“
   >
   > „§ 32 ods. 3 zákona č. 527/2002 Z. z. je založený na rovnakom princípe, ako ustanovenia Občianskeho zákonníka o bezdôvodnom obohatení.“
+
+**Kto prevzal výťažok a voči komu sa uplatňuje škoda.** Podľa bodov 14 a 15 bolo potrebné odlíšiť pohľadávku voči príjemcovi výťažku od nároku na náhradu škody voči inému subjektu. Pokiaľ vydražiteľ môže dosiahnuť vrátenie plnenia od príjemcu, zaplatená cena sama osebe ešte nepreukazuje majetkovú ujmu v rovnakej výške. Súd preto odlíšil judikatúru o voľbe právnej kvalifikácie nároku voči tej istej osobe. Právo na vrátenie výťažku v tomto prípade vyvodil priamo z odseku 3.
+
+*NS SR, uznesenie zo dňa 27. 9. 2018, [6Cdo/205/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=135092), ECLI:SK:NSSR:2018:1210218868.1.*
+
+**Čo bolo potrebné doplniť po zmene právneho posúdenia.** Po zrušení prvého odvolacieho rozsudku vychádzal krajský súd zo záväzného záveru, že ide o vrátenie výťažku od jeho príjemcov. Dovtedajšie tvrdenia a návrhy na dokazovanie sa sústreďovali na škodu. Súd preto zrušil prvostupňový rozsudok v časti týkajúcej sa dražobníka a uložil umožniť obom stranám doplniť tvrdenia aj dôkazy. Voči navrhovateľovi dražby bol pôvodný rozsudok už právoplatný (body 8 až 10).
+
+*Krajský súd v Bratislave, uznesenie zo dňa 31. 7. 2019, [8Co/255/2018](https://obcan.justice.sk/content/public/item/16560118-54e6-46c5-98d4-c2eb9b8ad2a9), ECLI:SK:KSBA:2019:1210218868.1.*
 
 ### § 33 — Osobitná zodpovednosť
 
